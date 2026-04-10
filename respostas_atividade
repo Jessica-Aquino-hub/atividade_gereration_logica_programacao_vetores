@@ -1,0 +1,49 @@
+//atividade_vetor_1 portugol
+
+programa {
+  funcao inicio() {
+    inteiro vetor[3] 
+    inteiro i
+    inteiro comparar
+    para (inteiro i = 0; i < 3 ; i++){
+      leia(vetor[i])
+    }
+    escreva(vetor[1])
+  }
+}
+
+
+//atividade_vetor_2 portugol
+
+programa {
+  funcao inicio() {
+    real media_total
+    inteiro soma_total
+    //elemento par e impares
+   inteiro var_1
+   inteiro var_2
+    leia(var_1)
+    leia(var_2)
+    real num_par = var_1%2
+    se(num_par != 0){
+      escreva("Elementos nos índices ímpares:", "\n")
+    }
+    senao{
+      escreva()
+    }
+    real num_par_2 = var_2%2
+    se(num_par_2 == 0){
+      escreva(var_2, " é um número par ")
+    }
+    senao{
+      escreva(var_2, "é um número impar")
+    }
+    
+
+
+    escreva("Elementos nos índices ímpares: ", "\n")
+    escreva("Elementos pares: ", "\n")
+    escreva("Soma: ",soma_total, "\n")
+    escreva("Média", media_total,"\n")
+  }
+}
